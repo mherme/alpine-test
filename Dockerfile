@@ -7,8 +7,6 @@ RUN git clone --depth=1 https://github.com/ciao-lang/ciao
 
 WORKDIR /ciao
 
-RUN cat /etc/os-release
-
 RUN cat /etc/os-release && gcc --version && apk info -v gcc
 
 RUN { \
