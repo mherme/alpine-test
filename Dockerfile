@@ -9,6 +9,8 @@ WORKDIR /ciao
 
 RUN cat /etc/os-release
 
+RUN cat /etc/os-release && gcc --version && apk info -v gcc
+
 RUN { \
     status=0; \
     ./ciao-boot.sh configure \
