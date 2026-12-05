@@ -6,7 +6,6 @@ ENV SHELL=/bin/sh
 RUN git clone --depth=1 https://github.com/ciao-lang/ciao
 
 WORKDIR /ciao
-COPY ciao/ ./
 
 RUN cat /etc/os-release
 
