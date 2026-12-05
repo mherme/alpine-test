@@ -1,0 +1,20 @@
+name: Ciao on Alpine
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  configure:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out the Dockerfile
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Configure Ciao in Docker
+        run: docker build --progress=plain .
